@@ -22,6 +22,7 @@ const band = (bodyColumns: number, maxRows = 10) => ({
   component: 'AbovePrompt' as const,
   props: {
     hasSurvey: false,
+    isCollapsed: false,
     isWorking: false,
     maxRows,
     bodyColumns,
